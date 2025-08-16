@@ -99,10 +99,28 @@
 
     <h1>Table 2</h1>
 
-   <table border="5" style="border-collapse: collapse;">
+   <table border="1" style="border-collapse: collapse;">
     <thead>
         <tr>
-            <th style="color: blueviolet;">A</th>
+            <th rowspan="2" style="border: 2px solid blueviolet;">A</th>
+            <th style="color: yellow; border: 2px solid blueviolet;">B</th>
+            <th rowspan="3" style="color: blue; border: 2px solid blueviolet;" >D</th>
+            <th colspan="2" style="color: green; border:  2px solid blueviolet;">E</th>
+            <th style="border: 2px solid blueviolet;">F</th>
+        </tr>
+        <tr>
+            <th style="color: palevioletred;border: 2px solid blueviolet;">C</th>
+            <th rowspan="2" style="color: gray; border: 2px solid blueviolet;">G</th>
+            <th rowspan="2" style="color: green; border: 2px solid blueviolet;">H</th>
+            <th rowspan="2" style="color: yellow; border: 2px solid blueviolet;">I</th>
+        </tr>
+        <tr>
+            <th colspan="2" style="color: red;border: 2px solid blueviolet;">J</th>
+        </tr>
+        <tr>
+            <th colspan="3" style="color: blue; border: 2px solid blueviolet;">K</th>
+            <th style="color: red;">L</th>
+            <th colspan="2" style="border: 2px solid blueviolet;">M</th>
         </tr>
     >
     </thead>
